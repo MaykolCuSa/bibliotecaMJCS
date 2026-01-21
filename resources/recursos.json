@@ -1,0 +1,262 @@
+{
+  "resources": [
+    {
+      "title": "Recurso de JavaScript",
+      "file": "ejemplo-javascript.md",
+      "tags": ["javascript", "programación", "frontend"],
+      "date": "01-2024"
+    },
+    {
+      "title": "Recurso de CSS",
+      "file": "ejemplo-css.md",
+      "tags": ["css", "diseño", "frontend"],
+      "date": "01-2024"
+    },
+    {
+      "title": "5 características modernas de CSS",
+      "file": "5 características modernas de CSS.md",
+      "tags": ["css", "frontend", "web", "diseño", "responsive"],
+      "date": "08-2024"
+    },
+    {
+      "title": "Implementación de Bottom Navigation View en Android Studio",
+      "file": "Android Studio Bottom Navigation View.md",
+      "tags": ["android", "android-studio", "navigation", "ui", "mobile", "fragments", "material-design", "java"],
+      "date": "06-2023"
+    },
+    {
+      "title": "Cómo publicar un proyecto de Angular en producción",
+      "file": "Angular Como Publicar proyecto de Angular.md",
+      "tags": ["angular", "frontend", "deployment", "build", "producción", "web", "cli"],
+      "date": "03-2023"
+    },
+    {
+      "title": "Angular In-Memory Web API: Simulación de backend para desarrollo",
+      "file": "Angular in memory web-api.md",
+      "tags": ["angular", "frontend", "testing", "mock", "api", "http", "desarrollo", "typescript"],
+      "date": "04-2023"
+    },
+    {
+      "title": "Lazy Loading en Angular: Carga perezosa de módulos y rutas",
+      "file": "Angular LazyLoad Cargar módulos y rutas de forma perezosa.md",
+      "tags": ["angular", "frontend", "performance", "optimización", "routing", "lazy-loading", "módulos", "typescript"],
+      "date": "05-2023"
+    },
+    {
+      "title": "Server-Side Rendering (SSR) en Angular",
+      "file": "Angular Server Side Rendering.md",
+      "tags": ["angular", "ssr", "server-side-rendering", "seo", "performance", "nodejs", "typescript", "frontend"],
+      "date": "02-2024"
+    },
+    {
+      "title": "7 proyectos para mejorar tu portafolio de desarrollador",
+      "file": "Aplicaciones que debes construir.md",
+      "tags": ["proyectos", "portafolio", "carrera", "ideas", "desarrollo", "full-stack", "aprendizaje"],
+      "date": "06-2022"
+    },
+    {
+      "title": "Documentación de APIs con Swagger/OpenAPI",
+      "file": "Aprende A Documentar Tu API Con Swagger.md",
+      "tags": ["api", "swagger", "openapi", "documentación", "rest", "backend", "yaml", "desarrollo"],
+      "date": "07-2021"
+    },
+    {
+      "title": "Diseño de portadas profesionales con PowerPoint",
+      "file": "Aprende a hacer portadas profesionales.md",
+      "tags": ["diseño", "powerpoint", "presentaciones", "gráfico", "portadas", "creatividad", "офис"],
+      "date": "03-2023"
+    },
+    {
+      "title": "Método efectivo para aprender inglés rápido",
+      "file": "APRENDE INGLÉS RÁPIDO y FÁCIL.md",
+      "tags": ["inglés", "idiomas", "aprendizaje", "inmersión", "estudio", "anki", "shadowing", "vocabulario"],
+      "date": "09-2023"
+    },
+    {
+      "title": "Buenas prácticas en el desarrollo de software",
+      "file": "Buenas practicas en el desarrollo de software.md",
+      "tags": ["desarrollo", "buenas-practicas", "codigo-limpio", "git", "refactoring", "deuda-tecnica", "soft-skills", "postmortem"],
+      "date": "05-2023"
+    },
+    {
+      "title": "Cálculo anual de ISR para personas físicas en México",
+      "file": "Cálculo anual de ISR para personas físicas.md",
+      "tags": ["impuestos", "isr", "sat", "mexico", "fiscal", "deducciones", "declaracion-anual", "finanzas"],
+      "date": "03-2024"
+    },
+    {
+      "title": "Clon de la landing page de GTA VI con animaciones scroll",
+      "file": "Clon del sitio web GTA6 HTML JavaScript & GSAP.md",
+      "tags": ["gsap", "javascript", "animaciones", "scroll", "astro", "tailwind", "scrolltrigger", "css-masks", "web-animations"],
+      "date": "10-2024"
+    },
+    {
+      "title": "Clonar interfaz de Instagram con Jetpack Compose",
+      "file": "Clonando Instagram con Jetpack Compose.md",
+      "tags": ["android", "jetpack-compose", "kotlin", "ui", "mobile", "coil", "lazycolumn", "material-design"],
+      "date": "07-2023"
+    },
+    {
+      "title": "Crear portfolio web minimalista imprimible con Astro",
+      "file": "Cómo Crear un Portfolio Web Minimalista.md",
+      "tags": ["astro", "portfolio", "cv", "json-resume", "css", "web", "minimalista", "imprimible"],
+      "date": "04-2024"
+    },
+    {
+      "title": "Crear wizard o formulario multi-paso con Angular Material Stepper",
+      "file": "Cómo crear un Wizard.md",
+      "tags": ["angular", "angular-material", "stepper", "wizard", "formulario", "reactive-forms", "typescript", "ux"],
+      "date": "05-2023"
+    },
+    {
+      "title": "Crear aplicación de escritorio multiplataforma con Kotlin y Compose Desktop",
+      "file": "Cómo CREAR una App de escritorio con Kotlin y Compose.md",
+      "tags": ["kotlin", "compose-desktop", "compose-multiplatform", "jetbrains", "desktop", "windows", "macos", "linux", "jvm"],
+      "date": "08-2023"
+    },
+    {
+      "title": "Diseñar interfaces de usuario en Android con Views y Layouts",
+      "file": "Cómo desarrollar una interfaz de usuario en Android.md",
+      "tags": ["android", "ui", "layouts", "views", "xml", "constraintlayout", "linearlayout", "android-studio"],
+      "date": "06-2021"
+    },
+    {
+      "title": "Estructurar carpetas en proyectos de software con arquitectura modular",
+      "file": "Cómo estructurar las carpetas de tu proyecto de programación.md",
+      "tags": ["arquitectura", "estructura", "folders", "best-practices", "screaming-architecture", "organizacion", "modular"],
+      "date": "03-2023"
+    },
+    {
+      "title": "Crear menú de botones flotantes en Android con FloatingActionButton",
+      "file": "Como hacer menu de botones flotantes en android.md",
+      "tags": ["android", "fab", "floating-action-button", "material-design", "ui", "menu", "speed-dial"],
+      "date": "09-2020"
+    },
+    {
+      "title": "Crear el juego Tetris completo en Unity",
+      "file": "Cómo hacer Tetris en Unity.md",
+      "tags": ["unity", "csharp", "game-development", "tetris", "2d", "grid-system", "tutorial"],
+      "date": "11-2019"
+    },
+    {
+      "title": "Crear un CRUD completo en Laravel 8",
+      "file": "Cómo HACER un CRUD en laravel 8.md",
+      "tags": ["laravel", "php", "crud", "mysql", "eloquent", "blade", "bootstrap", "autenticacion"],
+      "date": "09-2020"
+    },
+    {
+      "title": "Iniciar y detener un proyecto Angular",
+      "file": "Como Iniciar y Detener Un Proyecto Angular.md",
+      "tags": ["angular", "cli", "ng-serve", "desarrollo", "servidor", "live-reload", "proxy", "hmr"],
+      "date": "08-2021"
+    },
+    {
+      "title": "Instalar macOS Ventura en VirtualBox en Windows PC",
+      "file": "Cómo instalar macOS Ventura en VirtualBox en Windows PC.md",
+      "tags": ["macos", "ventura", "virtualbox", "hackintosh", "virtualizacion", "windows", "tutorial"],
+      "date": "11-2022"
+    },
+    {
+      "title": "Mejorar tu salario como programador",
+      "file": "Cómo mejorar tu salario como Programador.md",
+      "tags": ["carrera", "salario", "negociacion", "compensacion", "desarrollo-profesional", "tech-career", "faang"],
+      "date": "03-2023"
+    },
+    {
+      "title": "Ocultar ActionBar en Android Studio",
+      "file": "Cómo Ocultar o Quitar ActionBar de un Activity o de toda la App Android Studio.md",
+      "tags": ["android", "actionbar", "toolbar", "material-design", "ui", "themes", "kotlin", "java"],
+      "date": "05-2019"
+    },
+    {
+      "title": "Pensar en inglés sin traducir",
+      "file": "Cómo PENSAR en INGLÉS y NO TRADUCIR en tu CABEZA.md",
+      "tags": ["ingles", "idiomas", "aprendizaje", "fluidez", "inmersion", "anki", "comprension-auditiva", "speaking"],
+      "date": "08-2022"
+    },
+    {
+      "title": "Implementar anuncios en juegos con Unity Ads",
+      "file": "Como poner anuncios a tus juegos.md",
+      "tags": ["unity", "unity-ads", "monetizacion", "game-dev", "mobile", "android", "ios", "publicidad"],
+      "date": "10-2019"
+    },
+    {
+      "title": "Compilar y desplegar Angular en servidor compartido",
+      "file": "COMPILAR y DESPLEGAR en SERVIDOR COMPARTIDO.md",
+      "tags": ["angular", "deployment", "cpanel", "shared-hosting", "htaccess", "production", "build", "apache"],
+      "date": "06-2020"
+    },
+    {
+      "title": "Performance budgets para aplicaciones web",
+      "file": "Creando performance budgets.md",
+      "tags": ["performance", "web-vitals", "optimization", "lighthouse", "webpack", "bundle-size", "monitoring"],
+      "date": "09-2021"
+    },
+    {
+      "title": "Crear y gestionar bases de datos SQLite en Android Studio",
+      "file": "Crear base de datos en Android Studio SQLite.md",
+      "tags": ["android", "sqlite", "database", "java", "crud", "storage", "sql"],
+      "date": "08-2019"
+    },
+    {
+      "title": "CRUD completo en Android con Jetpack Compose y Room",
+      "file": "CRUD Android utilizando Jetpack Compose.md",
+      "tags": ["android", "jetpack-compose", "room", "kotlin", "crud", "mvvm", "coroutines", "flow"],
+      "date": "10-2022"
+    },
+    {
+      "title": "Crear proyecto CRUD con Ionic y Angular",
+      "file": "Crud IONIC Creando el proyecto.md",
+      "tags": ["ionic", "angular", "mobile", "hybrid-app", "typescript", "capacitor", "cli"],
+      "date": "06-2021"
+    },
+    {
+      "title": "Diseñar pantalla de login en Ionic con Angular",
+      "file": "Crud IONIC Maquetando el Login.md",
+      "tags": ["ionic", "angular", "login", "ui", "forms", "validation", "reactive-forms"],
+      "date": "06-2021"
+    },
+    {
+      "title": "Desarrollo de aplicación Android con MVVM, Clean Architecture y Testing",
+      "file": "Curso completo de nivel intermedio para Android .md",
+      "tags": ["android", "kotlin", "mvvm", "clean-architecture", "dagger-hilt", "retrofit", "camerax", "testing", "navigation-component"],
+      "date": "11-2023"
+    },
+    {
+      "title": "Implementación de Room Database en Android con Kotlin",
+      "file": "CURSO de ROOM DATABASE en ANDROID.md",
+      "tags": ["android", "kotlin", "room", "database", "sqlite", "dao", "entity", "coroutines", "flow", "migrations"],
+      "date": "09-2023"
+    },
+    {
+      "title": "Desarrollo de aplicación para medir el rendimiento de código JavaScript",
+      "file": "Desarrollo de APP para medir el RENDIMIENTO de tu código JavaScript.md",
+      "tags": ["javascript", "benchmarking", "web-workers", "performance", "vanilla-js", "svg", "eval", "ops-per-second"],
+      "date": "03-2024"
+    },
+    {
+      "title": "Desarrollo de chat IA con Gemini 2.5 y Next.js",
+      "file": "Desarrollo de Chat IA con Nano Banana de Google + React + Next.js.md",
+      "tags": ["nextjs", "react", "ai", "gemini", "google-ai", "vercel-ai-sdk", "image-generation", "chat", "typescript", "tailwind"],
+      "date": "12-2024"
+    },
+    {
+      "title": "Guía completa de herramientas y recursos para desarrollo frontend, frameworks y tecnologías modernas",
+      "file": "Desarrollo Frontend y Frameworks.md",
+      "tags": ["frontend", "frameworks", "angular", "react", "vue", "android", "jetpack-compose", "design-patterns", "ia", "hosting", "recursos", "herramientas", "desarrollo-web"],
+      "date": "01-2025"
+    },
+    {
+      "title": "Guía completa para convertirse en DevOps Engineer: fundamentos, herramientas y certificaciones",
+      "file": "DevOps Guia.md",
+      "tags": ["devops", "linux", "docker", "kubernetes", "aws", "azure", "terraform", "ansible", "ci-cd", "github-actions", "jenkins", "prometheus", "grafana", "elk", "certificaciones"],
+      "date": "01-2025"
+    },
+    {
+      "title": "Fundamentos de contenedores Docker y orquestación con Kubernetes",
+      "file": "Docker Containers and Kubernetes Fundamentals.md",
+      "tags": ["docker", "kubernetes", "contenedores", "k8s", "docker-compose", "pods", "deployments", "services", "ingress", "configmap", "secrets", "hpa", "devops", "cloud-native"],
+      "date": "06-2024"
+    }
+  ]
+}
