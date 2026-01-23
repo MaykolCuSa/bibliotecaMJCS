@@ -1,0 +1,389 @@
+# ==================================
+# 📚 Biblioteca - .gitignore
+# ==================================
+
+# ============================
+# 🍎 macOS
+# ============================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ============================
+# 🪟 Windows
+# ============================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# ============================
+# 🐧 Linux
+# ============================
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================
+# 💻 IDEs y Editores
+# ============================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# JetBrains IDEs (IntelliJ, WebStorm, PhpStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+sftp-config.json
+Package Control.last-run
+Package Control.ca-list
+Package Control.ca-bundle
+Package Control.system-ca-bundle
+Package Control.cache/
+Package Control.ca-certs/
+Package Control.merged-ca-bundle
+Package Control.user-ca-bundle
+oscrypto-ca-bundle.crt
+bh_unicode_properties.cache
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+*~
+tags
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================
+# 📦 Node.js y npm
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Package manager locks (descomenta si quieres commitearlos)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ============================
+# 🏗️ Build y Dist
+# ============================
+dist/
+dist-ssr/
+build/
+.output/
+.vercel/
+.netlify/
+
+# Astro (por si migras)
+.astro/
+
+# Next.js
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+
+# Gatsby
+.cache/
+public/
+
+# Vuepress
+.vuepress/dist/
+
+# Serverless
+.serverless/
+
+# FuseBox
+.fusebox/
+
+# DynamoDB Local
+.dynamodb/
+
+# TernJS
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Temporary folders
+tmp/
+temp/
+
+# ============================
+# 🔐 Variables de Entorno y Secretos
+# ============================
+.env
+.env.*
+!.env.example
+!.env.template
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Archivos de configuración sensibles
+*.key
+*.pem
+*.p12
+*.pfx
+*.cert
+*.crt
+*.cer
+*.der
+config.local.js
+config.local.json
+secrets.json
+credentials.json
+
+# ============================
+# 🗄️ Bases de Datos
+# ============================
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# ============================
+# 📊 Logs
+# ============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================
+# 🧪 Testing y Coverage
+# ============================
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+.grunt/
+.lock-wscript
+build/Release
+
+# Jest
+jest_coverage/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================
+# 🐍 Python (para el servidor local)
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.hypothesis/
+
+# Virtual environments
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ============================
+# 💾 Backups y Temporales
+# ============================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+*.orig
+*.old
+*.cache
+
+# Archivos de respaldo con sufijos comunes
+*.backup.*
+*-backup
+*_backup
+*-old
+*_old
+*.copy
+
+# ============================
+# 📦 Compresión y Archivos
+# ============================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+*.gz
+*.xz
+
+# ============================
+# 🎨 Recursos Grandes (opcional)
+# ============================
+# Descomenta si no quieres versionar archivos grandes
+# *.psd
+# *.ai
+# *.sketch
+# *.fig
+# *.mp4
+# *.mov
+# *.avi
+# *.wmv
+
+# ============================
+# 🔧 Otros
+# ============================
+
+# Lock files para Yarn berry
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Turbo
+.turbo/
+
+# Parcel
+.parcel-cache/
+
+# Sentry
+.sentryclirc
+
+# Wrangler (Cloudflare Workers)
+.dev.vars
+.wrangler/
+
+# MacOS Finder custom attributes
+.com.apple.FinderInfo
+
+# Temporary files
+*.swn
+*.swm
+*.swl
+*.swk
+*.swj
+
+# Editor backup files
+*~.nib
+*.perspectivev3
+xcuserdata/
+
+# Sistema de caché
+.sass-cache/
+*.css.map
+*.js.map
+
+# Thumbnails y previews
+.thumbnails/
+*.thumb

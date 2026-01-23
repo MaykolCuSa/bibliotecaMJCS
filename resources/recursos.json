@@ -1,16 +1,40 @@
 {
   "resources": [
     {
-      "title": "Recurso de JavaScript",
+      "title": "Guía completa de JavaScript moderno: fundamentos, ES6+, asincronía, DOM y mejores prácticas",
       "file": "ejemplo-javascript.md",
-      "tags": ["javascript", "programación", "frontend"],
+      "tags": ["javascript", "es6", "async-await", "promises", "closures", "dom", "arrays", "objetos", "classes", "modules", "typescript", "frontend", "programacion-funcional", "event-loop", "callbacks", "destructuring", "spread-operator", "arrow-functions", "best-practices"],
       "date": "01-2024"
     },
     {
-      "title": "Recurso de CSS",
+      "title": "Guía completa de estilos modernos con CSS: Flexbox, Grid, variables, animaciones y responsive design",
       "file": "ejemplo-css.md",
-      "tags": ["css", "diseño", "frontend"],
+      "tags": ["css", "flexbox", "grid", "animaciones", "responsive", "variables-css", "media-queries", "frontend", "diseño", "web", "transiciones", "best-practices"],
       "date": "01-2024"
+    },
+    {
+      "title": "Guía completa para formatear y reinstalar macOS: restauración de fábrica en Mac Intel y Apple Silicon",
+      "file": "FORMATEAR TU MAC BIEN, RÁPIDO Y FÁCIL.md",
+      "tags": ["macos", "mac", "formatear", "reinstalar", "apple-silicon", "intel", "modo-recuperacion", "utilidad-discos", "time-machine", "tutorial", "mantenimiento", "m1", "m2", "m3", "m4"],
+      "date": "01-2025"
+    },
+    {
+      "title": "Peticiones HTTP GET en Angular: consumir APIs RESTful con HttpClient",
+      "file": "GET en Angular.md",
+      "tags": ["angular", "http", "httpclient", "get", "api", "rest", "observable", "rxjs", "typescript", "services", "interfaces", "interceptors", "testing", "frontend"],
+      "date": "04-2021"
+    },
+    {
+      "title": "Guía completa de patrones de diseño en JavaScript y TypeScript: creational, structural y behavioral patterns",
+      "file": "Guía completa de patrones de diseño.md",
+      "tags": ["patrones-diseño", "design-patterns", "javascript", "typescript", "singleton", "factory", "builder", "decorator", "adapter", "proxy", "observer", "strategy", "command", "react", "vue", "angular", "arquitectura", "solid", "gof", "best-practices"],
+      "date": "05-2023"
+    },
+    {
+      "title": "Guía de estudio completa para programadores junior: ruta de aprendizaje, habilidades técnicas y transversales",
+      "file": "GUÍA de ESTUDIO para PROGRAMADORES JUNIOR.md",
+      "tags": ["carrera", "aprendizaje", "junior", "principiantes", "roadmap", "git", "testing", "frameworks", "clean-code", "solid", "portafolio", "buenas-practicas", "desarrollo-web", "programacion", "empleo", "habilidades", "vs-code", "terminal", "ingles"],
+      "date": "07-2022"
     },
     {
       "title": "5 características modernas de CSS",
@@ -257,6 +281,24 @@
       "file": "Docker Containers and Kubernetes Fundamentals.md",
       "tags": ["docker", "kubernetes", "contenedores", "k8s", "docker-compose", "pods", "deployments", "services", "ingress", "configmap", "secrets", "hpa", "devops", "cloud-native"],
       "date": "06-2024"
+    },
+    {
+      "title": "Top 10 herramientas gratuitas de inteligencia artificial para creación de contenido: imágenes, video, web y música",
+      "file": "HERRAMIENTAS GRATUITAS con IA.md",
+      "tags": ["ia", "inteligencia-artificial", "herramientas-ia", "generacion-imagenes", "ideogram", "leonardo-ai", "krea-ai", "freepik", "generacion-video", "kling-ai", "vidu-ai", "generacion-musica", "suno-ai", "udio", "hostinger", "website-builder", "upscaling", "ai-tools", "contenido-digital", "creadores-contenido"],
+      "date": "12-2024"
+    },
+    {
+      "title": "Herramientas esenciales de diseño y desarrollo web: documentación, tipografía, UI/UX, prototipos y APIs",
+      "file": "herramientas Diseño.md",
+      "tags": ["herramientas", "diseño", "desarrollo-web", "devdocs", "figma", "swagger", "tipografia", "google-fonts", "paletas-colores", "coolors", "iconos", "font-awesome", "css-generators", "optimizacion-imagenes", "tinypng", "accesibilidad", "material-design", "adobe-xd", "sketch", "documentacion-api"],
+      "date": "06-2023"
+    },
+    {
+      "title": "Integración completa de Firebase en aplicaciones Android: autenticación, notificaciones, Crashlytics y Firestore",
+      "file": "Firebase para Android.md",
+      "tags": ["firebase", "android", "authentication", "firestore", "cloud-messaging", "fcm", "crashlytics", "remote-config", "google-sign-in", "facebook-login", "push-notifications", "kotlin"],
+      "date": "05-2023"
     }
   ]
 }
