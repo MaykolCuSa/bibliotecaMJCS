@@ -1,6 +1,73 @@
 {
   "resources": [
     {
+      "title": "Guía completa para integrar la pasarela de pago Stripe en tu aplicación",
+      "file": "Integrar la pasarela de pago Stripe.md",
+      "tags": ["stripe", "pagos", "pasarela-pago", "payment-gateway", "backend", "api", "nodejs", "python", "php", "payment-intent", "checkout", "ecommerce", "tarjetas", "seguridad", "pci-dss", "webhooks", "metadata", "customers", "subscriptions", "recurrent-payments", "testing", "sandbox"],
+      "date": "06-2021"
+    },
+    {
+      "title": "Introducción al sistema de venta en Java y MySQL",
+      "file": "Introducción al Sistema de venta en Java y MySQL.md",
+      "tags": ["java", "mysql", "sistema de ventas", "crud", "pdf", "excel", "reportes", "estadísticas", "seguridad", "configuración", "login", "inventario", "facturación"],
+      "date": "01-2026",
+      "reference": "http://www.youtube.com/watch?v=IiOYjdzH_TM"
+    },
+    {
+      "title": "Cómo instalar Angular: guía completa para configurar tu entorno de desarrollo",
+      "file": "Instalar Angular.md",
+      "tags": ["angular", "instalacion", "nodejs", "npm", "angular-cli", "frontend", "typescript", "windows", "powershell", "tutorial", "vscode", "spa", "framework", "desarrollo-web", "comandos", "ng-serve", "componentes", "routing", "configuracion", "extensiones"],
+      "date": "03-2022"
+    },
+    {
+      "title": "Cómo instalar modelos de IA de código abierto en tu PC y Visual Studio Code con Ollama",
+      "file": "Instala los modelos Open Source de OpenAI en tu PC y VSC.md",
+      "tags": ["ollama", "ia", "vscode", "visual-studio-code", "llm", "modelos-lenguaje", "local", "open-source", "llama", "mistral", "codellama", "github-copilot", "continue", "desarrollo", "programacion", "asistente-ia", "gpt", "privacidad", "deepseek-coder", "autocompletado"],
+      "date": "01-2025"
+    },
+    {
+      "title": "Ejecutar inteligencia artificial gratis y localmente en tu PC",
+      "file": "IA GRATIS en tu PC.md",
+      "tags": ["ia", "inteligencia-artificial", "local", "lm-studio", "anythingllm", "pinokio", "invoke-ai", "llama", "stable-diffusion", "rag", "llm", "gpu", "nvidia", "privacidad", "chatgpt", "mistral", "phi-3", "gemma", "modelos-lenguaje", "generacion-imagenes", "inpainting", "outpainting"],
+      "date": "08-2024"
+    },
+    {
+      "title": "Diferencias entre HTTP PUT y PATCH al desarrollar una API REST",
+      "file": "HTTP PUT y PATCH al desarrollar una API REST.md",
+      "tags": ["http", "rest", "api", "put", "patch", "backend", "nodejs", "express", "python", "flask", "php", "laravel", "rest-api", "http-methods", "idempotencia", "actualizacion", "recursos", "best-practices", "web-services", "desarrollo-web"],
+      "date": "05-2022"
+    },
+    {
+      "title": "Cómo crear un cronómetro en Jetpack Compose",
+      "file": "How to create a Timer in Jetpack Compose.md",
+      "tags": ["jetpack-compose", "android", "kotlin", "timer", "cronometro", "launchedeffect", "coroutines", "state", "compose", "ui", "mobile", "tutorial", "codigo", "material3", "remember", "mutablestate"],
+      "date": "03-2023"
+    },
+    {
+      "title": "Herramientas y recursos para desarrollo web y diseño",
+      "file": "herramientas.md",
+      "tags": ["herramientas", "desarrollo", "diseño", "recursos", "multimedia", "pdf", "ocr", "grep", "material-design", "freepik", "iconos", "git", "github", "html", "templates", "productividad", "bibtex", "codigo", "frontend", "backend", "hardware", "asana", "prototyping"],
+      "date": "01-2025"
+    },
+    {
+      "title": "Herramientas para desarrollo PHP: virtualización, pagos, seguridad y formateo",
+      "file": "herramientas php.md",
+      "tags": ["php", "herramientas", "desarrollo", "backend", "virtualizacion", "proxmox", "kvm", "lxc", "stripe", "pasarela-pago", "ecommerce", "seguridad", "obfuscacion", "ioncube", "javascript-obfuscator", "minificacion", "beautifier", "formateo-codigo", "codigo", "proteccion-codigo"],
+      "date": "01-2025"
+    },
+    {
+      "title": "10 herramientas de IA gratuitas para diseño, marketing y contenido digital",
+      "file": "HERRAMIENTAS locas de IA.md",
+      "tags": ["ia", "inteligencia-artificial", "herramientas", "diseño", "marketing", "copywriting", "branding", "magic-eraser", "bigjpg", "namelix", "brandmark", "rytr", "thing-translator", "google-experiments", "generated-photos", "deep-nostalgia", "myheritage", "headlines", "coschedule", "edicion-fotos", "generador-logos", "generador-texto", "gan", "upscaling", "productividad", "gratuito"],
+      "date": "09-2022"
+    },
+    {
+      "title": "10 herramientas de IA gratuitas para diseño, marketing y creación de contenido",
+      "file": "HERRAMIENTAS locas de IA que te sorprenderán.md",
+      "tags": ["ia", "inteligencia-artificial", "herramientas", "diseño", "marketing", "copywriting", "branding", "generador-imagenes", "generador-logos", "generador-texto", "edicion-fotos", "magic-eraser", "bigjpg", "namelix", "brandmark", "rytr", "deep-nostalgia", "thing-translator", "generated-photos", "productividad", "gratuito"],
+      "date": "09-2022"
+    },
+    {
       "title": "Guía completa de JavaScript moderno: fundamentos, ES6+, asincronía, DOM y mejores prácticas",
       "file": "ejemplo-javascript.md",
       "tags": ["javascript", "es6", "async-await", "promises", "closures", "dom", "arrays", "objetos", "classes", "modules", "typescript", "frontend", "programacion-funcional", "event-loop", "callbacks", "destructuring", "spread-operator", "arrow-functions", "best-practices"],
